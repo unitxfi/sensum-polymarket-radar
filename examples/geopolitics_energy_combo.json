@@ -1,0 +1,18 @@
+{
+  "name": "Geopolitics & Energy 2-Leg Combo (Shipping Disruption + Crude Oil)",
+  "combo_quoted_price": 0.13,
+  "legs": [
+    {
+      "question": "Will Middle East strait shipping disruption persist into next quarter?",
+      "side": "YES",
+      "market_price": 0.35,
+      "asset_hint": "USO"
+    },
+    {
+      "question": "Will Brent Crude settle above $90 before quarter end?",
+      "side": "YES",
+      "market_price": 0.35,
+      "asset_hint": "USO"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "AI Compute Supply-Chain 2-Leg Combo (NVDA + TSMC)",
+  "combo_quoted_price": 0.16,
+  "legs": [
+    {
+      "question": "Will NVIDIA beat Q4 datacenter revenue guidance?",
+      "side": "YES",
+      "market_price": 0.40,
+      "asset_hint": "NVDA"
+    },
+    {
+      "question": "Will TSMC CoWoS packaging revenue grow above 25% YoY?",
+      "side": "YES",
+      "market_price": 0.40,
+      "asset_hint": "TSM"
+    }
+  ]
+}
