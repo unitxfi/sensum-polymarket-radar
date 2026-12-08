@@ -1,0 +1,35 @@
+{
+  "name": "sensum-polymarket-radar",
+  "version": "1.0.0",
+  "description": "Zero-dependency Polymarket + Sensum L0/GDI live market scanner & multi-leg Combo correlation auditor (MCP + Base Mainnet x402)",
+  "license": "MIT",
+  "homepage": "https://sensumai.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unitxfi/sensum-polymarket-radar.git"
+  },
+  "keywords": [
+    "polymarket",
+    "prediction-markets",
+    "x402",
+    "mcp",
+    "ai-agents",
+    "erc-8004",
+    "quant",
+    "risk-management"
+  ],
+  "bin": {
+    "sensum-radar": "./bin/sensum-radar.js",
+    "sensum-polymarket-radar": "./bin/sensum-radar.js"
+  },
+  "files": [
+    "bin/",
+    "radar.py",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

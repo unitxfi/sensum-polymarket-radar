@@ -33,7 +33,19 @@ Append-Only Paper Ledger (`paper_ledger.jsonl`) + Optional Discord / Slack Webho
 
 ---
 
-## Quickstart (Zero `pip install` — Pure Python 3.10+ Stdlib)
+## Quickstart (1-Command Instant Run — Zero `pip install`)
+
+Run directly without even cloning:
+
+```bash
+# Node.js (npx) — instant 1-line execution
+npx -y github:unitxfi/sensum-polymarket-radar --limit 6
+
+# Python (uvx / pipx) — instant 1-line execution
+uvx --from git+https://github.com/unitxfi/sensum-polymarket-radar sensum-radar --limit 6
+```
+
+Or clone and run with pure Python 3.10+ stdlib:
 
 ```bash
 git clone https://github.com/unitxfi/sensum-polymarket-radar.git

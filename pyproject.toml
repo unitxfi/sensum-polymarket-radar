@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sensum-polymarket-radar"
+version = "1.0.0"
+description = "Zero-dependency Polymarket + Sensum L0/GDI live market scanner & multi-leg Combo correlation auditor (MCP + Base Mainnet x402)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["polymarket", "prediction-markets", "x402", "mcp", "ai-agents", "erc-8004"]
+authors = [{ name = "Sensum", email = "hello@sensumai.org" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://sensumai.org"
+Repository = "https://github.com/unitxfi/sensum-polymarket-radar"
+
+[project.scripts]
+sensum-radar = "radar:main"
+
+[tool.setuptools]
+py-modules = ["radar"]
