@@ -6,7 +6,7 @@
 [![8004scan X Layer](https://img.shields.io/badge/ERC--8004_X_Layer-%2316481-111827)](https://www.8004scan.io/agents/xlayer/16481)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e)](./LICENSE)
 
-**Zero-dependency Python radar for Polymarket markets & multi-leg Combos**, powered by [Sensum (Xiaogan)](https://sensumai.org) L0/L1/L2 reality verification and cross-market GDI physical-field coupling.
+**Zero-dependency Python radar for Polymarket markets & multi-leg Combos**, powered by [Sensum](https://sensumai.org) L0/L1/L2 reality verification and cross-market Φ-GDI risk-field coupling.
 
 Most prediction-market bots only scrape Twitter sentiment and orderbooks — leaving them blind to two massive edges:
 1. **Rumor spikes vs. Primary L0 reality**: Detecting when social rumors spike a market without L0 primary filings or external market tape confirmation (`NOISE_SPIKE_FADE_CHECK` vs. `STEALTH_FLOW_FRONT_RUN_ALERT`).
